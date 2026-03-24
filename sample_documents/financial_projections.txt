@@ -1,0 +1,43 @@
+LearnLoop — Financial Projections (Year 1)
+Prepared: March 2026
+
+=== Revenue Model ===
+Pricing: $6/user/month (billed annually = $72/user/year)
+Average contract size target: 120 users × $72 = $8,640 ARR per customer
+Churn assumption: 10% annual (industry benchmark ~15%, we target better with high-touch onboarding)
+
+=== Year 1 Goals ===
+Q1 (Apr-Jun): 0 → 3 paying customers, focus on beta pilots
+  - 3 customers × $8,640 = $25,920 ARR at quarter end
+  - Revenue recognized: ~$6,480 (partial year)
+
+Q2 (Jul-Sep): 3 → 12 paying customers
+  - 12 × $8,640 = $103,680 ARR at quarter end
+  - Cumulative revenue: ~$38,880
+
+Q3 (Oct-Dec): 12 → 30 paying customers
+  - 30 × $8,640 = $259,200 ARR at quarter end
+  - Cumulative revenue: ~$116,640
+
+Q4 (Jan-Mar 2027): 30 → 60 paying customers
+  - 60 × $8,640 = $518,400 ARR at quarter end
+  - Cumulative revenue: ~$259,200
+
+=== Year 1 Total Revenue (recognized): ~$259,200
+
+=== Cost Structure ===
+Founding team (3 people, below-market): $240,000/year
+Infrastructure (AWS, APIs): $18,000/year (scales with users)
+Sales & Marketing: $36,000/year
+Legal/Admin/Other: $12,000/year
+Total burn: ~$306,000/year
+
+=== Runway ===
+Seed ask: $500,000 (18-month runway at current burn)
+Break-even ARR: ~$370,000 (approximately 43 average-sized customers)
+Path to break-even: Month 18-20 if Q4 growth target met
+
+=== Key Assumptions to Validate ===
+- Average contract size: need 5 closed deals to confirm $8,640 avg
+- Sales cycle: assuming 30-45 days for L&D manager champion
+- Expansion revenue: not modeled — upside if seat count grows

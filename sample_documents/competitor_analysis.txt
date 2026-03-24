@@ -1,0 +1,33 @@
+Competitor Analysis — LearnLoop vs. Existing Players
+Last updated: March 2026
+
+=== Degreed ===
+Pricing: ~$8-15/user/month (enterprise contracts, 500+ seat minimum)
+Strengths: Massive content library integrations, skill graph, strong brand
+Weaknesses: Complex to administer, no on-premise option, poor SMB support
+AI features: Basic recommendation engine, no generative AI as of Q1 2026
+
+=== 360Learning ===
+Pricing: $8/user/month (billed annually, 100 seat minimum)
+Strengths: Collaborative learning tools, good UX, EU data residency option
+Weaknesses: Limited analytics depth, thin mobile experience
+AI features: AI-assisted course builder (beta), no at-risk detection
+
+=== Docebo ===
+Pricing: Custom enterprise, typically $25k-$100k/year
+Strengths: Enterprise integrations (Salesforce, Workday), compliance focus
+Weaknesses: Very expensive, slow implementation (3-6 months avg), overkill for SMBs
+AI features: "Shape" AI product — content tagging and recommendations
+
+=== LearnersEdge (niche) ===
+Pricing: $5/user/month, no minimum
+Strengths: Simple, cheap, good for compliance-only use cases
+Weaknesses: No AI, no analytics, no integrations
+AI features: None
+
+=== Our Differentiation (LearnLoop) ===
+- Target: 50-500 employee companies (underserved)
+- Price point: $6/user/month, no seat minimum
+- Key differentiator: On-device AI processing (no PII leaves customer environment)
+- Unique feature: Real-time at-risk learner alerts with explainable reasons
+- Go-to-market: Bottom-up through L&D managers, not top-down enterprise sales

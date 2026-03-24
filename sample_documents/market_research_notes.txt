@@ -1,0 +1,29 @@
+Market Research Notes — EdTech Startup "LearnLoop"
+Date: March 2026
+Researcher: Sam M.
+
+--- Customer Interview #1 (University Instructor, Prof. Chen) ---
+Key pain points:
+- Spends 4-6 hours/week manually compiling student progress data across three platforms (LMS, Google Sheets, Zoom attendance)
+- Wants one dashboard but doesn't want to share student PII with another vendor
+- Would pay ~$150/month per course section if data stays on-premise
+- Biggest ask: "Just tell me which students are at risk before they drop the class"
+
+--- Customer Interview #2 (Corporate L&D Manager, Priya K.) ---
+Key pain points:
+- Team completes mandatory compliance training but retention is low (fails re-cert 40% of the time)
+- Current vendor charges per-seat, making it expensive for seasonal workers
+- Very interested in AI-generated micro-quizzes right after each lesson segment
+- Budget authority up to $20k/year without procurement approval
+
+--- Market Size Notes ---
+- US corporate training market: ~$90B (2025 est.)
+- EdTech VC investment down 30% YoY but enterprise deals steady
+- Competitors: Degreed, 360Learning, Docebo — all mid-market+ priced
+- Gap identified: no strong AI-native solution for sub-500-employee companies
+
+--- Survey Data (n=47 L&D professionals) ---
+- 72% say they manually move data between tools every week
+- 61% would switch vendors for better AI-generated content summaries
+- Only 23% currently use any AI tool in their workflow
+- Top requested feature: "automatic flagging of at-risk learners" (mentioned by 38%)

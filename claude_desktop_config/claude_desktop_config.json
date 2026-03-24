@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "research-agent": {
+      "command": "python3",
+      "args": ["/ABSOLUTE/PATH/TO/LTV/mcp_server/research_agent_server.py"],
+      "env": {}
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "/ABSOLUTE/PATH/TO/LTV/sample_documents",
+        "/ABSOLUTE/PATH/TO/LTV/reports"
+      ]
+    }
+  }
+}

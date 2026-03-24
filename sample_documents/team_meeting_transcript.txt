@@ -1,0 +1,28 @@
+LearnLoop Team Meeting — Sprint Planning
+Date: March 18, 2026
+Attendees: Sam (CEO), Anika (CTO), Jordan (Design), Marcus (Sales)
+
+--- Discussion Notes ---
+
+Sam: Okay let's talk about the next two weeks. Anika, where are we on the at-risk detection model?
+
+Anika: The prototype is working on our test dataset. Accuracy is around 83% for flagging students who eventually drop within 2 weeks. The main signal is a combination of login frequency drop, assignment submission timing, and video watch-through rate. We still need to tune the threshold — too sensitive right now, flagging about 20% of students when the real dropout rate is closer to 8%.
+
+Jordan: From a design standpoint, I've mocked up the instructor dashboard. Main concern from user testing: instructors don't trust the flag if they can't see *why* a student was flagged. We need explainability — even just "this student's login frequency dropped 60% in the last 7 days" would go a long way.
+
+Sam: That matches what Professor Chen told me. She said she'd only act on an alert if she understood the reason. Let's make explainability a must-have for the MVP.
+
+Marcus: On the sales side, had three demos this week. Two went well — both L&D managers, both excited about the at-risk feature. One enterprise call went sideways because they asked about SOC 2 compliance and we had to say not yet. I think we need to be more selective about which leads we take on right now.
+
+Anika: SOC 2 is probably 3-4 months out. We should probably gate enterprise calls for now.
+
+Sam: Agreed. Marcus, let's focus on 50-300 employee companies for now, L&D manager as champion. Anika, can you have the explainability layer ready for the next demo in two weeks?
+
+Anika: Yes, that's doable. I'll pair with Jordan on the format.
+
+--- Action Items ---
+1. Anika: Add explainability layer to at-risk alerts (due: April 1)
+2. Anika: Tune detection threshold to target <12% false positive rate (due: April 1)
+3. Jordan: Update dashboard mock with explainability panel (due: March 28)
+4. Marcus: Filter lead pipeline to 50-300 employee companies (immediate)
+5. Sam: Follow up with Prof. Chen for beta pilot agreement (due: March 25)
